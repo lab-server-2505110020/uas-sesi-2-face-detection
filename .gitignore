@@ -1,0 +1,8 @@
+.env
+certs/
+auth/
+*.db
+*.db-wal
+*.db-shm
+data/
+__pycache__/
